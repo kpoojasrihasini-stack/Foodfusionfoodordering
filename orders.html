@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Fusion - Orders</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Food Fusion Orders</h1>
+</header>
+
+<nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="orders.html" aria-current="page">Orders</a>
+    <a href="about.html">About</a>
+</nav>
+
+<main>
+    <section>
+        <h2>Your Order Details</h2>
+
+        <article class="food-card">
+            <h3>Chicken Biryani</h3>
+            <p>Price: ₹180</p>
+            <button type="button"
+                    aria-label="Add Chicken Biryani to order">
+                Add to Order
+            </button>
+        </article>
+
+        <article class="food-card">
+            <h3>Veg Pizza</h3>
+            <p>Price: ₹150</p>
+            <button type="button"
+                    aria-label="Add Veg Pizza to order">
+                Add to Order
+            </button>
+        </article>
+
+        <p role="status" aria-live="polite">
+            Your order details will appear here.
+        </p>
+    </section>
+
+    <section>
+        <button type="button"
+                aria-expanded="false"
+                aria-controls="offer">
+            View Special Offers
+        </button>
+
+        <div id="offer" hidden>
+            <p>Explore our delicious food collection!</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Thank you for choosing Food Fusion.</p>
+</footer>
+
+</body>
+</html>
